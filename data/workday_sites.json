@@ -1166,7 +1166,7 @@
   "dc": null,
   "site": null,
   "name": "Blue Cross Blue Shield of Massachusetts",
-  "attempts": 2
+  "attempts": 3
  },
  "bcbsmn": {
   "dc": null,
@@ -2087,10 +2087,9 @@
   "attempts": 3
  },
  "cityutilities": {
-  "dc": null,
-  "site": null,
-  "name": "City Utilities of Springfield",
-  "attempts": 2
+  "dc": "wd5",
+  "site": "Careers",
+  "name": "City Utilities of Springfield"
  },
  "clarioclinical": {
   "dc": "wd1",
@@ -2128,7 +2127,7 @@
   "dc": null,
   "site": null,
   "name": "Clemson University",
-  "attempts": 2
+  "attempts": 3
  },
  "cliftonlarsonallen": {
   "dc": null,
@@ -5198,7 +5197,7 @@
   "dc": null,
   "site": null,
   "name": "Lyreco",
-  "attempts": 2
+  "attempts": 3
  },
  "lyten": {
   "dc": null,
@@ -6222,7 +6221,7 @@
   "dc": null,
   "site": null,
   "name": "ODL",
-  "attempts": 2
+  "attempts": 3
  },
  "oh": {
   "dc": "wd3",
@@ -7107,7 +7106,7 @@
   "dc": null,
   "site": null,
   "name": "Resurgent Capital Services",
-  "attempts": 2
+  "attempts": 3
  },
  "revantage": {
   "dc": "wd1",
@@ -7118,7 +7117,7 @@
   "dc": null,
   "site": null,
   "name": "Revelyst",
-  "attempts": 2
+  "attempts": 3
  },
  "revvity": {
   "dc": "wd103",
@@ -8385,7 +8384,7 @@
   "dc": null,
   "site": null,
   "name": "Trinzic",
-  "attempts": 2
+  "attempts": 3
  },
  "triumf": {
   "dc": null,
@@ -8732,7 +8731,7 @@
   "dc": null,
   "site": null,
   "name": "Vantiva",
-  "attempts": 2
+  "attempts": 3
  },
  "vantive": {
   "dc": null,
