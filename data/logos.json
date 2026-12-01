@@ -303,6 +303,7 @@
 "Castelion Corporation": null,
 "Catalist": "catalist-me.com",
 "Cboe": null,
+"Cell Signaling Technology": "cellsignal.com",
 "Celonis": "celonis.com",
 "Cencora": null,
 "Center for Strategic and International Studies, Inc.": "csis.org",
@@ -704,6 +705,7 @@
 "Hyphenate": "hyphenate.life",
 "IAT Insurance Group": "iatinsurancegroup.com",
 "ICF": "icf.com",
+"ICONIQ Capital": "iconiqcapital.com",
 "ICONIQ Handshake": null,
 "ID.me": "id.me",
 "IDEXX": null,
@@ -1304,6 +1306,7 @@
 "Solace Health": "solacehealth.com",
 "Solar Turbines": "solarturbines.com",
 "Solid Power": "solidpowerbattery.com",
+"Solidigm": "solidigm.com",
 "SoloPulse": null,
 "Solventum": "solventum.de",
 "Sonos": "sonos.com",
@@ -1326,6 +1329,7 @@
 "Squarepoint Capital": "squarepoint-capital.com",
 "St. Jude Children's Research Hospital": "stjude.org",
 "St. Luke's University Health Network": "slhn.org",
+"Stand Insurance": null,
 "Stand Together": "standtogether.org",
 "Standard Aero": "standardaero.com",
 "Stanley Black & Decker": "stanleyblackanddecker.com",
@@ -1451,6 +1455,7 @@
 "US Foods": "usfoods.com",
 "USAFacts": "usafacts.org",
 "Uber": "uber.com",
+"Uber Freight": "uberfreight.com",
 "Uhaul": "uhaul.com",
 "UiPath": "uipath.com",
 "Uline": "uline.com",
@@ -1606,5 +1611,6 @@
 "ispace": "ispace.ge",
 "nVent": "nvent.com",
 "onepot": null,
-"onsemi": "kariera-onsemi.cz"
+"onsemi": "kariera-onsemi.cz",
+"xAI": "x.ai"
 }
