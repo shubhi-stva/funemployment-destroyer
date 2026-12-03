@@ -3180,6 +3180,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Beamery",
+  "slug": "beamery",
+  "ats": "ashby"
+ },
+ {
   "name": "Beauhurst",
   "slug": "beauhurst",
   "ats": "greenhouse"
@@ -3553,6 +3558,11 @@
   "name": "BlackSky",
   "slug": "blacksky",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Blacksmith",
+  "slug": "blacksmith",
+  "ats": "ashby"
  },
  {
   "name": "Blackstar",
@@ -4055,6 +4065,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Breeze Airways",
+  "slug": "flybreeze",
+  "ats": "workday"
+ },
+ {
   "name": "Breeze.cash",
   "slug": "breezecash",
   "ats": "greenhouse"
@@ -4258,6 +4273,11 @@
   "name": "Browserbase",
   "slug": "browserbase",
   "ats": "ashby"
+ },
+ {
+  "name": "Bruce Power",
+  "slug": "brucepower",
+  "ats": "workday"
  },
  {
   "name": "Brunswick",
@@ -5850,6 +5870,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Coco Robotics",
+  "slug": "cocodelivery",
+  "ats": "ashby"
+ },
+ {
   "name": "Codal",
   "slug": "codalinc",
   "ats": "greenhouse"
@@ -6027,6 +6052,11 @@
  {
   "name": "Colorado School of Mines",
   "slug": "mines",
+  "ats": "workday"
+ },
+ {
+  "name": "Colorado State University",
+  "slug": "csusystem",
   "ats": "workday"
  },
  {
@@ -8438,6 +8468,11 @@
   "name": "ENFOS",
   "slug": "enfos-inc",
   "ats": "workable"
+ },
+ {
+  "name": "Engelhart",
+  "slug": "engelhart",
+  "ats": "greenhouse"
  },
  {
   "name": "Engine",
@@ -10960,6 +10995,11 @@
   "ats": "lever"
  },
  {
+  "name": "Grand Canyon Education",
+  "slug": "gcu",
+  "ats": "workday"
+ },
+ {
   "name": "Grand Canyon University",
   "slug": "gcu",
   "ats": "workday"
@@ -12565,6 +12605,11 @@
   "ats": "workday"
  },
  {
+  "name": "Informed Solutions",
+  "slug": "informed-solutions",
+  "ats": "workable"
+ },
+ {
   "name": "Infoways",
   "slug": "Info-Ways",
   "ats": "smartrecruiters"
@@ -13730,6 +13775,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Kin Insurance",
+  "slug": "kin",
+  "ats": "ashby"
+ },
+ {
   "name": "Kinetic Systems",
   "slug": "kineticsystems",
   "ats": "ashby"
@@ -13843,6 +13893,11 @@
   "name": "Kled AI",
   "slug": "kled-ai",
   "ats": "ashby"
+ },
+ {
+  "name": "Klick",
+  "slug": "Klick1",
+  "ats": "smartrecruiters"
  },
  {
   "name": "Klue",
@@ -22795,6 +22850,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "Somnigroup",
+  "slug": "tempurpedic",
+  "ats": "workday"
+ },
+ {
   "name": "Sompo International Holdings",
   "slug": "endurance",
   "ats": "workday"
@@ -23053,6 +23113,11 @@
   "name": "Spin Master Corp.",
   "slug": "spinmaster",
   "ats": "workday"
+ },
+ {
+  "name": "SPLC",
+  "slug": "southernpovertylawcenter",
+  "ats": "greenhouse"
  },
  {
   "name": "Sporting Kansas City",
@@ -23557,6 +23622,11 @@
  {
   "name": "Substack",
   "slug": "substack",
+  "ats": "ashby"
+ },
+ {
+  "name": "Substrate Bio",
+  "slug": "ai-bio",
   "ats": "ashby"
  },
  {
@@ -24250,6 +24320,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Tensordyne",
+  "slug": "tensordyne",
+  "ats": "greenhouse"
+ },
+ {
   "name": "TensorWave",
   "slug": "tensorwave",
   "ats": "ashby"
@@ -24750,6 +24825,11 @@
   "ats": "workable"
  },
  {
+  "name": "Thornton Tomasetti",
+  "slug": "tt",
+  "ats": "workday"
+ },
+ {
   "name": "Thought Forge",
   "slug": "ThoughtForge",
   "ats": "smartrecruiters"
@@ -24932,6 +25012,11 @@
  {
   "name": "Tokio Marine Kiln",
   "slug": "tokiomarinekiln",
+  "ats": "workday"
+ },
+ {
+  "name": "Tokio Marine North America Services",
+  "slug": "tmnas",
   "ats": "workday"
  },
  {
@@ -26270,6 +26355,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Veradigm",
+  "slug": "veradigm",
+  "ats": "workday"
+ },
+ {
   "name": "Veralto",
   "slug": "veralto",
   "ats": "workday"
@@ -26893,6 +26983,11 @@
   "name": "Wayve",
   "slug": "wayve",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Wayve",
+  "slug": "wayve",
+  "ats": "ashby"
  },
  {
   "name": "We Are Social",
@@ -27868,5 +27963,10 @@
   "name": "Zus Health",
   "slug": "zus-health",
   "ats": "ashby"
+ },
+ {
+  "name": "Zynga",
+  "slug": "zyngaearlycareers",
+  "ats": "greenhouse"
  }
 ]

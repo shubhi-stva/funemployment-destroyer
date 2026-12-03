@@ -1529,6 +1529,11 @@
   "name": "Brown University Health",
   "attempts": 3
  },
+ "brucepower": {
+  "dc": "wd3",
+  "site": "BRUCEPOWER",
+  "name": "Bruce Power"
+ },
  "brunswick": {
   "dc": "wd1",
   "site": "search",
@@ -2479,6 +2484,12 @@
   "name": "C Spire",
   "attempts": 3
  },
+ "csusystem": {
+  "dc": null,
+  "site": null,
+  "name": "Colorado State University",
+  "attempts": 1
+ },
  "cswg": {
   "dc": null,
   "site": null,
@@ -3401,6 +3412,12 @@
   "site": null,
   "name": "Flutter",
   "attempts": 4
+ },
+ "flybreeze": {
+  "dc": null,
+  "site": null,
+  "name": "Breeze Airways",
+  "attempts": 1
  },
  "fmc": {
   "dc": "wd12",
@@ -8093,6 +8110,12 @@
   "name": "Tokyo Electron",
   "attempts": 3
  },
+ "tempurpedic": {
+  "dc": null,
+  "site": null,
+  "name": "Somnigroup",
+  "attempts": 1
+ },
  "tempus": {
   "dc": "wd5",
   "site": "tempus_careers",
@@ -8252,6 +8275,12 @@
   "dc": "wd1",
   "site": "tjx_External",
   "name": "TJX"
+ },
+ "tmnas": {
+  "dc": null,
+  "site": null,
+  "name": "Tokio Marine North America Services",
+  "attempts": 1
  },
  "tmobile": {
   "dc": "wd1",
@@ -8434,6 +8463,12 @@
   "dc": "wd1",
   "site": "tsys",
   "name": "Global Payments"
+ },
+ "tt": {
+  "dc": null,
+  "site": null,
+  "name": "Thornton Tomasetti",
+  "attempts": 1
  },
  "ttc": {
   "dc": null,
@@ -8793,6 +8828,12 @@
   "site": null,
   "name": "Vera Bradley",
   "attempts": 3
+ },
+ "veradigm": {
+  "dc": null,
+  "site": null,
+  "name": "Veradigm",
+  "attempts": 1
  },
  "veralto": {
   "dc": null,
