@@ -210,6 +210,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Abaka AI",
+  "slug": "abaka",
+  "ats": "ashby"
+ },
+ {
   "name": "ABB",
   "slug": "abb",
   "ats": "workday"
@@ -1288,6 +1293,11 @@
   "name": "Ambi Robotics",
   "slug": "ambirobotics",
   "ats": "lever"
+ },
+ {
+  "name": "Ambiq",
+  "slug": "ambiqmicroinc",
+  "ats": "greenhouse"
  },
  {
   "name": "Ambral",
@@ -3665,6 +3675,11 @@
   "ats": "rippling"
  },
  {
+  "name": "Bloom Nutrition",
+  "slug": "nutrabolt",
+  "ats": "workday"
+ },
+ {
   "name": "Bloomberg Industry Group",
   "slug": "bloomberg",
   "ats": "workday"
@@ -5890,6 +5905,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Code Metal",
+  "slug": "code-metal",
+  "ats": "ashby"
+ },
+ {
   "name": "Codeage",
   "slug": "Codeage",
   "ats": "smartrecruiters"
@@ -7008,6 +7028,11 @@
   "name": "Dalcour Maclaren",
   "slug": "dalcourmaclaren",
   "ats": "workday"
+ },
+ {
+  "name": "Dallas Behavioral Healthcare Hospital",
+  "slug": "dbhh",
+  "ats": "workable"
  },
  {
   "name": "Dallas College",
@@ -8918,6 +8943,11 @@
   "name": "Eversource Energy",
   "slug": "eversource",
   "ats": "workday"
+ },
+ {
+  "name": "Evio",
+  "slug": "evio",
+  "ats": "greenhouse"
  },
  {
   "name": "Evolent",
@@ -19830,6 +19860,11 @@
   "ats": "workday"
  },
  {
+  "name": "PricewaterhouseCoopers (PwC)",
+  "slug": "pwc",
+  "ats": "workday"
+ },
+ {
   "name": "Prime Intellect",
   "slug": "primeintellect",
   "ats": "ashby"
@@ -20908,6 +20943,11 @@
   "name": "Republic Services",
   "slug": "republic",
   "ats": "workday"
+ },
+ {
+  "name": "Rescale",
+  "slug": "rescale",
+  "ats": "ashby"
  },
  {
   "name": "Research Innovations",
@@ -22740,6 +22780,11 @@
   "ats": "workable"
  },
  {
+  "name": "SLR Consulting",
+  "slug": "slrconsulting",
+  "ats": "workday"
+ },
+ {
   "name": "Smarkets",
   "slug": "smarkets",
   "ats": "ashby"
@@ -23127,6 +23172,11 @@
  {
   "name": "Spacial AI",
   "slug": "spacial",
+  "ats": "ashby"
+ },
+ {
+  "name": "Spade",
+  "slug": "spade",
   "ats": "ashby"
  },
  {
@@ -24085,6 +24135,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Tactile Medical",
+  "slug": "tactilemedical",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Tahoe Therapeutics",
   "slug": "tahoebio-ai",
   "ats": "lever"
@@ -24483,6 +24538,11 @@
   "name": "Terranova",
   "slug": "terranova",
   "ats": "ashby"
+ },
+ {
+  "name": "TerraPower",
+  "slug": "terrapowerllc",
+  "ats": "greenhouse"
  },
  {
   "name": "Teserac",
