@@ -1115,6 +1115,11 @@
   "ats": "lever"
  },
  {
+  "name": "Ally Financial",
+  "slug": "ally",
+  "ats": "workday"
+ },
+ {
   "name": "Alma",
   "slug": "alma",
   "ats": "greenhouse"
@@ -2645,6 +2650,11 @@
   "ats": "workday"
  },
  {
+  "name": "Austin Sensing Company",
+  "slug": "austinsensing",
+  "ats": "ashby"
+ },
+ {
   "name": "Authentic",
   "slug": "authenticbrandsgroup",
   "ats": "greenhouse"
@@ -2945,6 +2955,11 @@
   "ats": "workday"
  },
  {
+  "name": "Baba",
+  "slug": "baba",
+  "ats": "ashby"
+ },
+ {
   "name": "Babel Street",
   "slug": "babelstreet",
   "ats": "greenhouse"
@@ -3008,6 +3023,11 @@
   "name": "Ballotpedia",
   "slug": "ballotpedia",
   "ats": "workable"
+ },
+ {
+  "name": "Bally's Intralot",
+  "slug": "ballysintralotsa",
+  "ats": "recruitee"
  },
  {
   "name": "BambooHR",
@@ -6805,6 +6825,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Cryptic Vector",
+  "slug": "crypticvector",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Crystal Dynamics",
   "slug": "crystaldynamics",
   "ats": "greenhouse"
@@ -7467,6 +7492,11 @@
  {
   "name": "DH Pace",
   "slug": "dhpace",
+  "ats": "greenhouse"
+ },
+ {
+  "name": "DHI Group",
+  "slug": "dhigroupinc",
   "ats": "greenhouse"
  },
  {
@@ -15255,6 +15285,11 @@
   "ats": "workday"
  },
  {
+  "name": "Maersk",
+  "slug": "maersk",
+  "ats": "workday"
+ },
+ {
   "name": "Magellan Health",
   "slug": "magellanhealth",
   "ats": "workday"
@@ -17640,6 +17675,11 @@
   "ats": "workday"
  },
  {
+  "name": "Northmarq",
+  "slug": "northmarq",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Northrop Grumman",
   "slug": "ngc",
   "ats": "workday"
@@ -18493,6 +18533,11 @@
   "name": "Order.co",
   "slug": "orderco",
   "ats": "rippling"
+ },
+ {
+  "name": "Ordnance Survey",
+  "slug": "ordnancesurvey",
+  "ats": "workday"
  },
  {
   "name": "Oregon State Government",
@@ -22825,6 +22870,16 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Smartsheet",
+  "slug": "smartsheetur",
+  "ats": "greenhouse"
+ },
+ {
+  "name": "Smartsheet",
+  "slug": "smartsheetjobads",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Smarty",
   "slug": "smarty",
   "ats": "rippling"
@@ -23223,6 +23278,11 @@
   "name": "SpawGlass",
   "slug": "spawglass",
   "ats": "lever"
+ },
+ {
+  "name": "Spear AI",
+  "slug": "spear-ai",
+  "ats": "ashby"
  },
  {
   "name": "Specialized",
@@ -25968,6 +26028,11 @@
   "name": "Unisys",
   "slug": "unisys",
   "ats": "workday"
+ },
+ {
+  "name": "Unit21",
+  "slug": "unit21",
+  "ats": "rippling"
  },
  {
   "name": "United Franchise Group",

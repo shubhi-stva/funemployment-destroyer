@@ -416,6 +416,11 @@
   "site": "allstate_careers",
   "name": "Allstate Insurance Company"
  },
+ "ally": {
+  "dc": "wd1",
+  "site": "ally",
+  "name": "Ally Financial"
+ },
  "alsacstjude": {
   "dc": null,
   "site": null,
@@ -4819,10 +4824,9 @@
   "attempts": 3
  },
  "kbpbrands": {
-  "dc": null,
-  "site": null,
-  "name": "KBP Brands",
-  "attempts": 2
+  "dc": "wd1",
+  "site": "careers",
+  "name": "KBP Brands"
  },
  "kbr": {
   "dc": "wd5",
@@ -6349,6 +6353,12 @@
   "dc": "wd5",
   "site": "Careers",
   "name": "Orchid Orthopedic Solutions"
+ },
+ "ordnancesurvey": {
+  "dc": null,
+  "site": null,
+  "name": "Ordnance Survey",
+  "attempts": 1
  },
  "oregon": {
   "dc": null,
