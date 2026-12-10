@@ -1680,6 +1680,12 @@
   "name": "Canadian Tire",
   "attempts": 3
  },
+ "canalbarge": {
+  "dc": null,
+  "site": null,
+  "name": "Canal Barge",
+  "attempts": 1
+ },
  "candescent": {
   "dc": null,
   "site": null,

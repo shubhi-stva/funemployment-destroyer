@@ -280,6 +280,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Absci",
+  "slug": "absci",
+  "ats": "ashby"
+ },
+ {
   "name": "Absolics",
   "slug": "absolicsinc",
   "ats": "greenhouse"
@@ -4647,6 +4652,11 @@
  {
   "name": "Canadian Tire",
   "slug": "canadiantirecorporation",
+  "ats": "workday"
+ },
+ {
+  "name": "Canal Barge",
+  "slug": "canalbarge",
   "ats": "workday"
  },
  {
@@ -10663,6 +10673,11 @@
   "name": "GeoComply",
   "slug": "geocomply-2",
   "ats": "lever"
+ },
+ {
+  "name": "Geoprobe Systems",
+  "slug": "geoprobe",
+  "ats": "workable"
  },
  {
   "name": "Georgetown University",
@@ -17115,6 +17130,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Ncino",
+  "slug": "ncinoinc",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Ncr",
   "slug": "ncr",
   "ats": "workday"
@@ -20388,6 +20408,11 @@
   "name": "Quantum",
   "slug": "quantum",
   "ats": "ashby"
+ },
+ {
+  "name": "Quantum Space",
+  "slug": "quantumspacellc",
+  "ats": "greenhouse"
  },
  {
   "name": "Quantum Workplace",
@@ -24745,6 +24770,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "The American Housing Corporation",
+  "slug": "american-housing",
+  "ats": "ashby"
+ },
+ {
   "name": "The Andersons",
   "slug": "andersonsinc",
   "ats": "workday"
@@ -26845,6 +26875,11 @@
   "ats": "oracle"
  },
  {
+  "name": "Virginia Green",
+  "slug": "virginiagreen",
+  "ats": "lever"
+ },
+ {
   "name": "Viridien",
   "slug": "cgg",
   "ats": "workday"
@@ -27738,6 +27773,11 @@
   "name": "World Kinect",
   "slug": "wfscorp",
   "ats": "workday"
+ },
+ {
+  "name": "World Mechanics",
+  "slug": "worldmechanics",
+  "ats": "ashby"
  },
  {
   "name": "World Surf League",
