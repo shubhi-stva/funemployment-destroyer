@@ -710,6 +710,11 @@
   "ats": "lever"
  },
  {
+  "name": "AgentDynamics",
+  "slug": "agentdynamics",
+  "ats": "ashby"
+ },
+ {
   "name": "Agentis Capital",
   "slug": "agentis-capital-advisors",
   "ats": "ashby"
@@ -3135,6 +3140,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Basecamp Research",
+  "slug": "basecamp-research",
+  "ats": "ashby"
+ },
+ {
   "name": "Baselayer",
   "slug": "baselayer",
   "ats": "greenhouse"
@@ -3168,6 +3178,11 @@
   "name": "Baxter International",
   "slug": "baxter",
   "ats": "workday"
+ },
+ {
+  "name": "Bayesian Health",
+  "slug": "bayesianhealth",
+  "ats": "ashby"
  },
  {
   "name": "Baystate Health",
@@ -5713,6 +5728,11 @@
   "name": "CLEAR",
   "slug": "clear",
   "ats": "greenhouse"
+ },
+ {
+  "name": "ClearEdge",
+  "slug": "clearedge",
+  "ats": "lever"
  },
  {
   "name": "Clearer.io",
@@ -8430,6 +8450,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Emerson Collective",
+  "slug": "emersoncollective",
+  "ats": "lever"
+ },
+ {
   "name": "Emerson Electric",
   "slug": "hdjq.fa.us2.oraclecloud.com",
   "ats": "oracle"
@@ -10438,6 +10463,11 @@
   "name": "Gas South",
   "slug": "gassouth",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Gauntlet Networks",
+  "slug": "gauntlet",
+  "ats": "lever"
  },
  {
   "name": "GCM Grosvenor",
@@ -20785,6 +20815,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "Redapt",
+  "slug": "redapt",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Reddit",
   "slug": "reddit",
   "ats": "greenhouse"
@@ -20813,6 +20848,11 @@
   "name": "Redis",
   "slug": "redis",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Redly Games",
+  "slug": "redlygames",
+  "ats": "ashby"
  },
  {
   "name": "Redwood Credit Union",
@@ -23985,6 +24025,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Superlinear",
+  "slug": "superlinear",
+  "ats": "ashby"
+ },
+ {
   "name": "Supernova Technology",
   "slug": "supernova-technology",
   "ats": "rippling"
@@ -25358,6 +25403,11 @@
   "name": "Topgolf International",
   "slug": "topgolf",
   "ats": "workday"
+ },
+ {
+  "name": "Topline Pro",
+  "slug": "topline-pro",
+  "ats": "ashby"
  },
  {
   "name": "TOPPAN Packaging Americas",
@@ -27608,6 +27658,11 @@
   "name": "Wing Assistant",
   "slug": "getwingapp",
   "ats": "lever"
+ },
+ {
+  "name": "Winklevoss Capital",
+  "slug": "winklevosscapital",
+  "ats": "ashby"
  },
  {
   "name": "Winland Foods",
