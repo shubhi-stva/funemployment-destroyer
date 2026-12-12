@@ -2457,6 +2457,12 @@
   "name": "Criteo",
   "attempts": 3
  },
+ "crossagency": {
+  "dc": null,
+  "site": null,
+  "name": "Crossagency",
+  "attempts": 1
+ },
  "crosscountrymortgage": {
   "dc": null,
   "site": null,
@@ -2846,6 +2852,12 @@
   "dc": "wd1",
   "site": "Search",
   "name": "Duke Energy"
+ },
+ "dulyhealthandcare": {
+  "dc": null,
+  "site": null,
+  "name": "Duly Health and Care",
+  "attempts": 1
  },
  "dutchbros": {
   "dc": null,
@@ -4557,6 +4569,12 @@
   "site": null,
   "name": "Intuitive Research and Technology Corporation",
   "attempts": 3
+ },
+ "intuitivemachines": {
+  "dc": null,
+  "site": null,
+  "name": "Intuitivemachines",
+  "attempts": 1
  },
  "invenergyllc": {
   "dc": "wd1",
@@ -8219,6 +8237,12 @@
   "site": null,
   "name": "Claremont McKenna College",
   "attempts": 3
+ },
+ "theclearinghouse": {
+  "dc": null,
+  "site": null,
+  "name": "The Clearing House",
+  "attempts": 1
  },
  "thecsp": {
   "dc": null,
