@@ -1470,6 +1470,11 @@
   "ats": "workday"
  },
  {
+  "name": "Amfam",
+  "slug": "amfam",
+  "ats": "workday"
+ },
+ {
   "name": "Amgen",
   "slug": "amgen",
   "ats": "workday"

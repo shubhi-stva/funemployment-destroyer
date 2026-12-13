@@ -2461,7 +2461,7 @@
   "dc": null,
   "site": null,
   "name": "Crossagency",
-  "attempts": 1
+  "attempts": 2
  },
  "crosscountrymortgage": {
   "dc": null,
@@ -2857,7 +2857,7 @@
   "dc": null,
   "site": null,
   "name": "Duly Health and Care",
-  "attempts": 1
+  "attempts": 2
  },
  "dutchbros": {
   "dc": null,
@@ -4574,7 +4574,7 @@
   "dc": null,
   "site": null,
   "name": "Intuitivemachines",
-  "attempts": 1
+  "attempts": 2
  },
  "invenergyllc": {
   "dc": "wd1",
@@ -8242,7 +8242,7 @@
   "dc": null,
   "site": null,
   "name": "The Clearing House",
-  "attempts": 1
+  "attempts": 2
  },
  "thecsp": {
   "dc": null,
