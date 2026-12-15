@@ -2122,6 +2122,12 @@
   "site": "clarivate_careers",
   "name": "Clarivate"
  },
+ "clark": {
+  "dc": null,
+  "site": null,
+  "name": "Clark Construction",
+  "attempts": 1
+ },
  "claytonhomes": {
   "dc": null,
   "site": null,
@@ -4192,6 +4198,11 @@
   "name": "Holman",
   "attempts": 3
  },
+ "holycross": {
+  "dc": "wd12",
+  "site": "Careers",
+  "name": "College of the Holy Cross"
+ },
  "homedepot": {
   "dc": null,
   "site": null,
@@ -4840,6 +4851,11 @@
   "dc": "wd1",
   "site": "KAUAI_External_Career_Site",
   "name": "County of Kauai"
+ },
+ "kauffman": {
+  "dc": "wd1",
+  "site": "External",
+  "name": "Ewing Marion Kauffman Foundation"
  },
  "kbi": {
   "dc": null,

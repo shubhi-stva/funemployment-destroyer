@@ -680,6 +680,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Aevius Labs",
+  "slug": "aevius",
+  "ats": "ashby"
+ },
+ {
   "name": "Affirm",
   "slug": "affirm",
   "ats": "greenhouse"
@@ -4000,6 +4005,11 @@
   "ats": "workday"
  },
  {
+  "name": "Boskalis",
+  "slug": "Boskalis",
+  "ats": "smartrecruiters"
+ },
+ {
   "name": "Boson Ai",
   "slug": "bosonai",
   "ats": "lever"
@@ -5425,6 +5435,11 @@
   "ats": "workday"
  },
  {
+  "name": "CIeNET International",
+  "slug": "cienet",
+  "ats": "workable"
+ },
+ {
   "name": "Cigna Group",
   "slug": "cigna",
   "ats": "workday"
@@ -5698,6 +5713,11 @@
   "name": "Clark",
   "slug": "clark",
   "ats": "ashby"
+ },
+ {
+  "name": "Clark Construction",
+  "slug": "clark",
+  "ats": "workday"
  },
  {
   "name": "Clasp",
@@ -6092,6 +6112,11 @@
  {
   "name": "College Board",
   "slug": "collegeboard",
+  "ats": "workday"
+ },
+ {
+  "name": "College of the Holy Cross",
+  "slug": "holycross",
   "ats": "workday"
  },
  {
@@ -8985,6 +9010,11 @@
   "ats": "workday"
  },
  {
+  "name": "EUROPEAN DYNAMICS",
+  "slug": "european-dynamics",
+  "ats": "workable"
+ },
+ {
   "name": "European Tour Group",
   "slug": "europeantour",
   "ats": "workday"
@@ -9077,6 +9107,11 @@
  {
   "name": "Evonik",
   "slug": "evonik",
+  "ats": "workday"
+ },
+ {
+  "name": "Ewing Marion Kauffman Foundation",
+  "slug": "kauffman",
   "ats": "workday"
  },
  {
@@ -9338,6 +9373,11 @@
   "name": "Farfetch",
   "slug": "farfetch",
   "ats": "lever"
+ },
+ {
+  "name": "Farm Credit Bank of Texas",
+  "slug": "farmcreditbankoftexas",
+  "ats": "greenhouse"
  },
  {
   "name": "Farm Credit Canada",
@@ -11373,6 +11413,11 @@
   "name": "Guardian Life",
   "slug": "guardianlife",
   "ats": "workday"
+ },
+ {
+  "name": "Guardify",
+  "slug": "guardify",
+  "ats": "recruitee"
  },
  {
   "name": "Guggenheim",
@@ -13455,6 +13500,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "January",
+  "slug": "january",
+  "ats": "ashby"
+ },
+ {
   "name": "Jasperholdings",
   "slug": "jasperholdings",
   "ats": "workday"
@@ -13753,6 +13803,11 @@
   "name": "Kabam",
   "slug": "kabam",
   "ats": "lever"
+ },
+ {
+  "name": "Kafene",
+  "slug": "kafene",
+  "ats": "ashby"
  },
  {
   "name": "Kainos",
@@ -25978,6 +26033,11 @@
   "name": "Two Six Technologies",
   "slug": "twosixtechnologies",
   "ats": "greenhouse"
+ },
+ {
+  "name": "TXSE",
+  "slug": "txse",
+  "ats": "lever"
  },
  {
   "name": "Typeface",
