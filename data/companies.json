@@ -1645,6 +1645,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Angi",
+  "slug": "angi",
+  "ats": "ashby"
+ },
+ {
   "name": "Angle Health",
   "slug": "anglehealth",
   "ats": "ashby"
@@ -6698,6 +6703,11 @@
   "name": "Covestro",
   "slug": "covestro",
   "ats": "workday"
+ },
+ {
+  "name": "CoW DAO",
+  "slug": "cow-dao",
+  "ats": "ashby"
  },
  {
   "name": "Cowboy Space",
@@ -11820,6 +11830,11 @@
   "ats": "workday"
  },
  {
+  "name": "Henry Ford Health",
+  "slug": "HenryFordHealth1",
+  "ats": "smartrecruiters"
+ },
+ {
   "name": "Henry Schein",
   "slug": "henryschein",
   "ats": "workday"
@@ -11857,6 +11872,11 @@
  {
   "name": "Hewlett Packard (HP)",
   "slug": "hp",
+  "ats": "workday"
+ },
+ {
+  "name": "Hewlett Packard Enterprise",
+  "slug": "hpe",
   "ats": "workday"
  },
  {
@@ -15655,6 +15675,11 @@
   "ats": "workday"
  },
  {
+  "name": "Marmon Holdings",
+  "slug": "marmon",
+  "ats": "workday"
+ },
+ {
   "name": "Marqeta",
   "slug": "marqeta",
   "ats": "greenhouse"
@@ -16715,6 +16740,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Monaco",
+  "slug": "monaco",
+  "ats": "ashby"
+ },
+ {
   "name": "Monarch Money",
   "slug": "monarchmoney",
   "ats": "ashby"
@@ -17353,6 +17383,11 @@
   "name": "NeoSigma",
   "slug": "neosigma",
   "ats": "rippling"
+ },
+ {
+  "name": "Neptune Medical",
+  "slug": "neptunemedical",
+  "ats": "greenhouse"
  },
  {
   "name": "Nerdio",
@@ -19195,6 +19230,11 @@
   "ats": "workday"
  },
  {
+  "name": "PEAK6",
+  "slug": "peak6group",
+  "ats": "workday"
+ },
+ {
   "name": "Peakhealth AI Inc",
   "slug": "peakhealth-ai",
   "ats": "rippling"
@@ -20668,6 +20708,11 @@
   "name": "RadiantSecurity",
   "slug": "radiantsecurity",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Radical Health",
+  "slug": "radical-health",
+  "ats": "ashby"
  },
  {
   "name": "Radius Limited",
@@ -23068,6 +23113,11 @@
   "name": "Smiths Detection Group",
   "slug": "SmithsGroup2",
   "ats": "smartrecruiters"
+ },
+ {
+  "name": "Snap",
+  "slug": "snapchat",
+  "ats": "workday"
  },
  {
   "name": "Snap",
@@ -25565,6 +25615,11 @@
   "ats": "lever"
  },
  {
+  "name": "TP-ICAP",
+  "slug": "tp",
+  "ats": "workday"
+ },
+ {
   "name": "TP-Link Systems",
   "slug": "tp-link-usa-corp",
   "ats": "workable"
@@ -27298,6 +27353,11 @@
   "name": "Waggoner Financial",
   "slug": "waggoner-financial",
   "ats": "workable"
+ },
+ {
+  "name": "Walden Robotics",
+  "slug": "walden-robotics",
+  "ats": "rippling"
  },
  {
   "name": "Walker & Dunlop",
