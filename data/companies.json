@@ -3415,6 +3415,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Beta Technologies",
+  "slug": "summer2027",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Beth Israel Lahey Health",
   "slug": "bilh",
   "ats": "workday"
@@ -7080,6 +7085,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Cyngyn",
+  "slug": "cyngn",
+  "ats": "rippling"
+ },
+ {
   "name": "CyrusOne",
   "slug": "cyrusone",
   "ats": "workday"
@@ -7693,6 +7703,11 @@
   "name": "Discernis",
   "slug": "discernis",
   "ats": "ashby"
+ },
+ {
+  "name": "Disco",
+  "slug": "careers-at-disco",
+  "ats": "rippling"
  },
  {
   "name": "Discord",
@@ -8870,6 +8885,11 @@
   "ats": "workday"
  },
  {
+  "name": "Equiniti",
+  "slug": "equiniti",
+  "ats": "workday"
+ },
+ {
   "name": "Equinix",
   "slug": "equinix",
   "ats": "workday"
@@ -9085,6 +9105,11 @@
   "ats": "workday"
  },
  {
+  "name": "EVgo",
+  "slug": "evgo-careers",
+  "ats": "rippling"
+ },
+ {
   "name": "Evio",
   "slug": "evio",
   "ats": "greenhouse"
@@ -9218,6 +9243,11 @@
   "name": "Exploration Technology Corp.",
   "slug": "etg",
   "ats": "rippling"
+ },
+ {
+  "name": "Exponential Security Labs",
+  "slug": "exponential",
+  "ats": "ashby"
  },
  {
   "name": "Extra Space Storage",
@@ -10003,6 +10033,11 @@
   "name": "Focused",
   "slug": "focused",
   "ats": "ashby"
+ },
+ {
+  "name": "Fogsphere",
+  "slug": "fogsphere",
+  "ats": "rippling"
  },
  {
   "name": "Foley Hoag",
@@ -11175,6 +11210,11 @@
   "ats": "workday"
  },
  {
+  "name": "Gournay Consulting",
+  "slug": "gournay-consulting",
+  "ats": "rippling"
+ },
+ {
   "name": "Gousto",
   "slug": "Gousto1",
   "ats": "smartrecruiters"
@@ -11328,6 +11368,11 @@
   "name": "Greenhouse",
   "slug": "greenhouse",
   "ats": "greenhouse"
+ },
+ {
+  "name": "GreenLancer",
+  "slug": "greenlancer",
+  "ats": "rippling"
  },
  {
   "name": "Greenlight",
@@ -17240,6 +17285,11 @@
   "ats": "ashby"
  },
  {
+  "name": "NationsBenefits",
+  "slug": "nationsbenefits",
+  "ats": "breezy"
+ },
+ {
   "name": "Nationwide",
   "slug": "nationwide",
   "ats": "workday"
@@ -18213,6 +18263,11 @@
   "name": "Octopus Energy",
   "slug": "octoenergy",
   "ats": "lever"
+ },
+ {
+  "name": "Oddball",
+  "slug": "oddball",
+  "ats": "greenhouse"
  },
  {
   "name": "Odin Dynamics, Inc",
@@ -19460,6 +19515,11 @@
   "ats": "workday"
  },
  {
+  "name": "PetSafe Brands",
+  "slug": "radiosystemscorporation",
+  "ats": "workday"
+ },
+ {
   "name": "Pew Research Center",
   "slug": "pewtrusts",
   "ats": "workday"
@@ -19478,6 +19538,11 @@
   "name": "PGIM",
   "slug": "pru",
   "ats": "workday"
+ },
+ {
+  "name": "PGTEK",
+  "slug": "pgtek",
+  "ats": "workable"
  },
  {
   "name": "Phaidra",
@@ -20467,6 +20532,11 @@
  {
   "name": "Pyrovio",
   "slug": "pyrovio",
+  "ats": "breezy"
+ },
+ {
+  "name": "Q-Block Computing",
+  "slug": "q-block-computing",
   "ats": "breezy"
  },
  {
@@ -21783,6 +21853,11 @@
   "name": "RRS Group",
   "slug": "RRSGroup",
   "ats": "smartrecruiters"
+ },
+ {
+  "name": "Rsli",
+  "slug": "rsli",
+  "ats": "workday"
  },
  {
   "name": "RSM",
@@ -23898,6 +23973,11 @@
   "name": "SteelEye",
   "slug": "SteelEye",
   "ats": "smartrecruiters"
+ },
+ {
+  "name": "Steelhead Technologies",
+  "slug": "steelhead-technologies-inc",
+  "ats": "rippling"
  },
  {
   "name": "SteerBridge",
@@ -26625,6 +26705,11 @@
   "ats": "ashby"
  },
  {
+  "name": "UTA",
+  "slug": "rideuta",
+  "ats": "workday"
+ },
+ {
   "name": "UTHealth Houston",
   "slug": "fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com",
   "ats": "oracle"
@@ -27768,6 +27853,11 @@
   "name": "White Cap Supply Holdings",
   "slug": "whitecap",
   "ats": "workday"
+ },
+ {
+  "name": "WhiteMatter",
+  "slug": "quilr-inc",
+  "ats": "rippling"
  },
  {
   "name": "WhiteWater Midstream",

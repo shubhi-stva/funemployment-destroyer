@@ -3060,6 +3060,12 @@
   "site": "UR_External",
   "name": "Equifax"
  },
+ "equiniti": {
+  "dc": null,
+  "site": null,
+  "name": "Equiniti",
+  "attempts": 1
+ },
  "equinix": {
   "dc": "wd1",
   "site": "External",
@@ -7048,6 +7054,12 @@
   "name": "Radiance Technologies",
   "attempts": 3
  },
+ "radiosystemscorporation": {
+  "dc": null,
+  "site": null,
+  "name": "PetSafe Brands",
+  "attempts": 1
+ },
  "rakuten": {
   "dc": null,
   "site": null,
@@ -7258,6 +7270,12 @@
   "site": "richemont",
   "name": "Richemont"
  },
+ "rideuta": {
+  "dc": null,
+  "site": null,
+  "name": "UTA",
+  "attempts": 1
+ },
  "ringcentral": {
   "dc": "wd1",
   "site": "ringcentral_careers",
@@ -7363,6 +7381,12 @@
   "dc": "wd1",
   "site": "Careers",
   "name": "Road Runner"
+ },
+ "rsli": {
+  "dc": null,
+  "site": null,
+  "name": "Rsli",
+  "attempts": 1
  },
  "rsm": {
   "dc": "wd1",
