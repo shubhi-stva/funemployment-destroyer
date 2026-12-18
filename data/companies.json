@@ -1265,6 +1265,11 @@
   "ats": "workday"
  },
  {
+  "name": "Altium Packaging",
+  "slug": "ccc",
+  "ats": "workday"
+ },
+ {
   "name": "Alto-Shaam",
   "slug": "Alto-Shaam",
   "ats": "smartrecruiters"
@@ -4690,6 +4695,11 @@
   "ats": "lever"
  },
  {
+  "name": "Canada Rocket Company",
+  "slug": "canada-rocket-company",
+  "ats": "rippling"
+ },
+ {
   "name": "Canadian Bank Note",
   "slug": "CanadianBankNoteCompany",
   "ats": "smartrecruiters"
@@ -6293,6 +6303,11 @@
   "name": "Composio",
   "slug": "composio",
   "ats": "ashby"
+ },
+ {
+  "name": "Computational Physics",
+  "slug": "cpi",
+  "ats": "rippling"
  },
  {
   "name": "Computer Services",
@@ -12895,6 +12910,11 @@
   "ats": "workable"
  },
  {
+  "name": "Infleqtion",
+  "slug": "infleqtion",
+  "ats": "workable"
+ },
+ {
   "name": "Infojini",
   "slug": "InfojiniInc1",
   "ats": "smartrecruiters"
@@ -15075,6 +15095,11 @@
   "ats": "workday"
  },
  {
+  "name": "Lloyd's",
+  "slug": "lloyds",
+  "ats": "workday"
+ },
+ {
   "name": "Lloyds Bank",
   "slug": "lbg",
   "ats": "workday"
@@ -15237,6 +15262,11 @@
  {
   "name": "Loyola Marymount University",
   "slug": "lmu",
+  "ats": "workday"
+ },
+ {
+  "name": "Lozier",
+  "slug": "lozier",
   "ats": "workday"
  },
  {
@@ -21495,6 +21525,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Ria Money Transfer",
+  "slug": "ria-money-transfer",
+  "ats": "ashby"
+ },
+ {
   "name": "RIB Software",
   "slug": "aveva",
   "ats": "workday"
@@ -22353,6 +22388,11 @@
   "name": "Sciforium",
   "slug": "sciforium",
   "ats": "ashby"
+ },
+ {
+  "name": "SciPlay",
+  "slug": "lnw",
+  "ats": "workday"
  },
  {
   "name": "SciTec",
@@ -26963,6 +27003,11 @@
   "name": "Veolia",
   "slug": "veoliauki",
   "ats": "workday"
+ },
+ {
+  "name": "Veolia",
+  "slug": "Veolia",
+  "ats": "smartrecruiters"
  },
  {
   "name": "Vera Bradley",

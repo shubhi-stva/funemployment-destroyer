@@ -1817,6 +1817,11 @@
   "name": "Chanel",
   "attempts": 3
  },
+ "ccc": {
+  "dc": "wd5",
+  "site": "ccc_External",
+  "name": "Altium Packaging"
+ },
  "cccis": {
   "dc": "wd1",
   "site": "broadbean_external",
@@ -5193,6 +5198,12 @@
   "site": "llbean_careers",
   "name": "L.L.Bean"
  },
+ "lloyds": {
+  "dc": null,
+  "site": null,
+  "name": "Lloyd's",
+  "attempts": 1
+ },
  "lmcu": {
   "dc": null,
   "site": null,
@@ -5225,6 +5236,11 @@
   "site": null,
   "name": "Lowe's",
   "attempts": 3
+ },
+ "lozier": {
+  "dc": "wd5",
+  "site": "lozier_careers",
+  "name": "Lozier"
  },
  "lplfinancial": {
   "dc": "wd1",
