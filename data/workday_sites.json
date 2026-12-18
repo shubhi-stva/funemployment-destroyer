@@ -3064,7 +3064,7 @@
   "dc": null,
   "site": null,
   "name": "Equiniti",
-  "attempts": 2
+  "attempts": 3
  },
  "equinix": {
   "dc": "wd1",
@@ -7058,7 +7058,7 @@
   "dc": null,
   "site": null,
   "name": "PetSafe Brands",
-  "attempts": 2
+  "attempts": 3
  },
  "rakuten": {
   "dc": null,
@@ -7274,7 +7274,7 @@
   "dc": null,
   "site": null,
   "name": "UTA",
-  "attempts": 2
+  "attempts": 3
  },
  "ringcentral": {
   "dc": "wd1",
@@ -7386,7 +7386,7 @@
   "dc": null,
   "site": null,
   "name": "Rsli",
-  "attempts": 2
+  "attempts": 3
  },
  "rsm": {
   "dc": "wd1",
