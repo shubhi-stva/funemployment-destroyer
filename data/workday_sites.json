@@ -3623,10 +3623,9 @@
   "name": "Great American Insurance Company"
  },
  "galderma": {
-  "dc": null,
-  "site": null,
-  "name": "Galderma",
-  "attempts": 1
+  "dc": "wd3",
+  "site": "External",
+  "name": "Galderma"
  },
  "gapinc": {
   "dc": "wd1",
@@ -7011,7 +7010,7 @@
   "dc": null,
   "site": null,
   "name": "Puma",
-  "attempts": 1
+  "attempts": 2
  },
  "pureinsurance": {
   "dc": null,
@@ -7397,7 +7396,7 @@
   "dc": null,
   "site": null,
   "name": "Rosendin",
-  "attempts": 1
+  "attempts": 2
  },
  "roswellpark": {
   "dc": null,
@@ -8496,7 +8495,7 @@
   "dc": null,
   "site": null,
   "name": "Trafigura",
-  "attempts": 1
+  "attempts": 2
  },
  "tranetechnologies": {
   "dc": null,
