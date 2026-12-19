@@ -3622,6 +3622,12 @@
   "site": "gaig_External",
   "name": "Great American Insurance Company"
  },
+ "galderma": {
+  "dc": null,
+  "site": null,
+  "name": "Galderma",
+  "attempts": 1
+ },
  "gapinc": {
   "dc": "wd1",
   "site": "gapinc",
@@ -7001,6 +7007,12 @@
   "name": "PulteGroup",
   "attempts": 3
  },
+ "puma": {
+  "dc": null,
+  "site": null,
+  "name": "Puma",
+  "attempts": 1
+ },
  "pureinsurance": {
   "dc": null,
   "site": null,
@@ -7380,6 +7392,12 @@
   "dc": "wd3",
   "site": "professional",
   "name": "Rolls-Royce"
+ },
+ "rosendin": {
+  "dc": null,
+  "site": null,
+  "name": "Rosendin",
+  "attempts": 1
  },
  "roswellpark": {
   "dc": null,
@@ -8473,6 +8491,12 @@
   "site": null,
   "name": "TP-Link Systems",
   "attempts": 3
+ },
+ "trafigura": {
+  "dc": null,
+  "site": null,
+  "name": "Trafigura",
+  "attempts": 1
  },
  "tranetechnologies": {
   "dc": null,
