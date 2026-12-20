@@ -7010,7 +7010,7 @@
   "dc": null,
   "site": null,
   "name": "Puma",
-  "attempts": 2
+  "attempts": 3
  },
  "pureinsurance": {
   "dc": null,
@@ -7396,7 +7396,7 @@
   "dc": null,
   "site": null,
   "name": "Rosendin",
-  "attempts": 2
+  "attempts": 3
  },
  "roswellpark": {
   "dc": null,
@@ -8495,7 +8495,7 @@
   "dc": null,
   "site": null,
   "name": "Trafigura",
-  "attempts": 2
+  "attempts": 3
  },
  "tranetechnologies": {
   "dc": null,
