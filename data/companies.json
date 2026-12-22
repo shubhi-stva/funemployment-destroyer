@@ -1120,6 +1120,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Alloy Partners",
+  "slug": "alloy-partners",
+  "ats": "workable"
+ },
+ {
   "name": "Allstate Insurance Company",
   "slug": "allstate",
   "ats": "workday"
@@ -8260,6 +8265,11 @@
   "ats": "workday"
  },
  {
+  "name": "Echo Neurotechnologies",
+  "slug": "echo",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Echodyne",
   "slug": "echodynecorp",
   "ats": "greenhouse"
@@ -14045,6 +14055,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "Kelvion",
+  "slug": "KelvionHoldingGmbH",
+  "ats": "smartrecruiters"
+ },
+ {
   "name": "Kemper",
   "slug": "kemper",
   "ats": "workday"
@@ -14118,6 +14133,11 @@
   "name": "Keycafe",
   "slug": "keycafe",
   "ats": "workable"
+ },
+ {
+  "name": "Keyera",
+  "slug": "keyera",
+  "ats": "workday"
  },
  {
   "name": "Keyfactor",
@@ -16615,6 +16635,11 @@
   "ats": "rippling"
  },
  {
+  "name": "Mindy Support",
+  "slug": "mindy",
+  "ats": "lever"
+ },
+ {
   "name": "Minitab",
   "slug": "minitab",
   "ats": "greenhouse"
@@ -17658,6 +17683,11 @@
   "name": "New Relic",
   "slug": "newrelic",
   "ats": "greenhouse"
+ },
+ {
+  "name": "New Western Acquisitions",
+  "slug": "newwesterncorporate",
+  "ats": "lever"
  },
  {
   "name": "New York ISO",
@@ -22620,6 +22650,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Self-Help Credit Union",
+  "slug": "selfhelp",
+  "ats": "workday"
+ },
+ {
   "name": "Semgrep",
   "slug": "semgrep",
   "ats": "ashby"
@@ -23780,6 +23815,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "SportsMed Physical Therapy",
+  "slug": "spineandsportsmed",
+  "ats": "lever"
+ },
+ {
   "name": "Spotify",
   "slug": "spotify",
   "ats": "lever"
@@ -24738,6 +24778,11 @@
   "name": "Tapestry",
   "slug": "tapestry",
   "ats": "workday"
+ },
+ {
+  "name": "Tapestry",
+  "slug": "tapestryenergy",
+  "ats": "greenhouse"
  },
  {
   "name": "Target",
@@ -26453,6 +26498,11 @@
   "name": "UMC Health System",
   "slug": "umchealthsystem",
   "ats": "workday"
+ },
+ {
+  "name": "UMRF Ventures Website",
+  "slug": "umrfventures",
+  "ats": "greenhouse"
  },
  {
   "name": "Uncountable",
