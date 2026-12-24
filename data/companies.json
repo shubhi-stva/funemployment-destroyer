@@ -5720,6 +5720,11 @@
   "ats": "lever"
  },
  {
+  "name": "Civitech",
+  "slug": "civitech",
+  "ats": "greenhouse"
+ },
+ {
   "name": "ClaimSorted",
   "slug": "claimsorted",
   "ats": "ashby"
@@ -8113,6 +8118,11 @@
   "name": "Duku AI",
   "slug": "duku-ai",
   "ats": "rippling"
+ },
+ {
+  "name": "Dulo",
+  "slug": "dulo-technologies",
+  "ats": "ashby"
  },
  {
   "name": "Duly Health and Care",
@@ -11535,6 +11545,11 @@
   "ats": "workday"
  },
  {
+  "name": "Guardant Health",
+  "slug": "gh",
+  "ats": "workday"
+ },
+ {
   "name": "Guardian Life",
   "slug": "guardianlife",
   "ats": "workday"
@@ -13525,6 +13540,11 @@
   "ats": "workday"
  },
  {
+  "name": "IST Precision",
+  "slug": "ist-precision",
+  "ats": "workable"
+ },
+ {
   "name": "Istari Digital",
   "slug": "istaridigital",
   "ats": "lever"
@@ -15008,6 +15028,11 @@
   "name": "Lila Sciences",
   "slug": "lilasciences",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Lilac Solutions",
+  "slug": "lilac-solutions",
+  "ats": "rippling"
  },
  {
   "name": "Lilly USA",
