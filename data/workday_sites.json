@@ -1494,7 +1494,7 @@
   "dc": null,
   "site": null,
   "name": "Brixmor Property Group",
-  "attempts": 1
+  "attempts": 2
  },
  "broadcom": {
   "dc": null,
@@ -1526,7 +1526,7 @@
   "dc": null,
   "site": null,
   "name": "Brooklyn Public Library",
-  "attempts": 1
+  "attempts": 2
  },
  "brooksauto": {
   "dc": null,
@@ -3038,7 +3038,7 @@
   "dc": null,
   "site": null,
   "name": "Sunoco",
-  "attempts": 1
+  "attempts": 2
  },
  "enovis": {
   "dc": "wd5",
@@ -3969,7 +3969,7 @@
   "dc": null,
   "site": null,
   "name": "GSMA",
-  "attempts": 1
+  "attempts": 2
  },
  "gtsgbu": {
   "dc": null,
@@ -4226,7 +4226,7 @@
   "dc": null,
   "site": null,
   "name": "HITT Contracting",
-  "attempts": 1
+  "attempts": 2
  },
  "hkex": {
   "dc": null,
@@ -5117,7 +5117,7 @@
   "dc": null,
   "site": null,
   "name": "Lansing Board of Water & Light",
-  "attempts": 1
+  "attempts": 2
  },
  "learfield": {
   "dc": "wd5",
@@ -5216,7 +5216,7 @@
   "dc": null,
   "site": null,
   "name": "Lindt & Sprüngli",
-  "attempts": 1
+  "attempts": 2
  },
  "linklogistics": {
   "dc": null,
@@ -5239,7 +5239,7 @@
   "dc": null,
   "site": null,
   "name": "Lithium Americas",
-  "attempts": 1
+  "attempts": 2
  },
  "littelfuse": {
   "dc": null,
@@ -6239,7 +6239,7 @@
   "dc": null,
   "site": null,
   "name": "North Mississippi Health Services",
-  "attempts": 1
+  "attempts": 2
  },
  "nordic": {
   "dc": "wd1",
@@ -6488,7 +6488,7 @@
   "dc": null,
   "site": null,
   "name": "Onni Group",
-  "attempts": 1
+  "attempts": 2
  },
  "ontic": {
   "dc": "wd103",
@@ -6905,7 +6905,7 @@
   "dc": null,
   "site": null,
   "name": "PL Marketing",
-  "attempts": 1
+  "attempts": 2
  },
  "plugpower": {
   "dc": null,
@@ -8383,7 +8383,7 @@
   "dc": null,
   "site": null,
   "name": "Tepa",
-  "attempts": 1
+  "attempts": 2
  },
  "tera": {
   "dc": null,
@@ -9224,7 +9224,7 @@
   "dc": null,
   "site": null,
   "name": "Vibrantz Technologies",
-  "attempts": 1
+  "attempts": 2
  },
  "virtua": {
   "dc": null,
