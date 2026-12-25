@@ -1490,6 +1490,12 @@
   "name": "Bristol Myers Squibb",
   "attempts": 3
  },
+ "brixmor": {
+  "dc": null,
+  "site": null,
+  "name": "Brixmor Property Group",
+  "attempts": 1
+ },
  "broadcom": {
   "dc": null,
   "site": null,
@@ -1515,6 +1521,12 @@
   "dc": "wd5",
   "site": "brookfield",
   "name": "Argo Group"
+ },
+ "brooklynpubliclibrary": {
+  "dc": null,
+  "site": null,
+  "name": "Brooklyn Public Library",
+  "attempts": 1
  },
  "brooksauto": {
   "dc": null,
@@ -3022,6 +3034,12 @@
   "site": "External",
   "name": "Energy Northwest"
  },
+ "energytransfer": {
+  "dc": null,
+  "site": null,
+  "name": "Sunoco",
+  "attempts": 1
+ },
  "enovis": {
   "dc": "wd5",
   "site": "enovis",
@@ -3947,6 +3965,12 @@
   "name": "Haleon",
   "attempts": 3
  },
+ "gsma": {
+  "dc": null,
+  "site": null,
+  "name": "GSMA",
+  "attempts": 1
+ },
  "gtsgbu": {
   "dc": null,
   "site": null,
@@ -4197,6 +4221,12 @@
   "dc": "wd1",
   "site": "hitachi",
   "name": "Hitachi Energy"
+ },
+ "hitt": {
+  "dc": null,
+  "site": null,
+  "name": "HITT Contracting",
+  "attempts": 1
  },
  "hkex": {
   "dc": null,
@@ -5083,6 +5113,12 @@
   "site": "lbg_careers",
   "name": "Lloyds Bank"
  },
+ "lbwl": {
+  "dc": null,
+  "site": null,
+  "name": "Lansing Board of Water & Light",
+  "attempts": 1
+ },
  "learfield": {
   "dc": "wd5",
   "site": "learfield",
@@ -5176,6 +5212,12 @@
   "name": "Eli Lilly and Company",
   "attempts": 3
  },
+ "lindtspruengli": {
+  "dc": null,
+  "site": null,
+  "name": "Lindt & Sprüngli",
+  "attempts": 1
+ },
  "linklogistics": {
   "dc": null,
   "site": null,
@@ -5192,6 +5234,12 @@
   "site": null,
   "name": "Lithia Motors",
   "attempts": 3
+ },
+ "lithiumamericas": {
+  "dc": null,
+  "site": null,
+  "name": "Lithium Americas",
+  "attempts": 1
  },
  "littelfuse": {
   "dc": null,
@@ -6187,6 +6235,12 @@
   "site": "njm",
   "name": "NJM Insurance Group"
  },
+ "nmhs": {
+  "dc": null,
+  "site": null,
+  "name": "North Mississippi Health Services",
+  "attempts": 1
+ },
  "nordic": {
   "dc": "wd1",
   "site": "nordic",
@@ -6267,6 +6321,11 @@
   "site": null,
   "name": "Endeavor Health",
   "attempts": 3
+ },
+ "nsu": {
+  "dc": "wd501",
+  "site": "nsu",
+  "name": "Norfolk State University"
  },
  "ntrs": {
   "dc": "wd1",
@@ -6424,6 +6483,12 @@
   "dc": "wd1",
   "site": "oneoncology",
   "name": "OneOncology"
+ },
+ "onni": {
+  "dc": null,
+  "site": null,
+  "name": "Onni Group",
+  "attempts": 1
  },
  "ontic": {
   "dc": "wd103",
@@ -6835,6 +6900,12 @@
   "site": null,
   "name": "Plexus",
   "attempts": 3
+ },
+ "plmarketing": {
+  "dc": null,
+  "site": null,
+  "name": "PL Marketing",
+  "attempts": 1
  },
  "plugpower": {
   "dc": null,
@@ -8308,6 +8379,12 @@
   "site": "Tencent_Careers",
   "name": "Tencent"
  },
+ "tepa": {
+  "dc": null,
+  "site": null,
+  "name": "Tepa",
+  "attempts": 1
+ },
  "tera": {
   "dc": null,
   "site": null,
@@ -9142,6 +9219,12 @@
   "site": null,
   "name": "Vibrant Emotional Health",
   "attempts": 3
+ },
+ "vibrantz": {
+  "dc": null,
+  "site": null,
+  "name": "Vibrantz Technologies",
+  "attempts": 1
  },
  "virtua": {
   "dc": null,

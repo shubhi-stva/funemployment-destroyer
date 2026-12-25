@@ -4300,6 +4300,11 @@
   "ats": "workday"
  },
  {
+  "name": "Brixmor Property Group",
+  "slug": "brixmor",
+  "ats": "workday"
+ },
+ {
   "name": "Broadcom Limited",
   "slug": "broadcom",
   "ats": "workday"
@@ -4348,6 +4353,11 @@
   "name": "Brooklinen",
   "slug": "brooklinen",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Brooklyn Public Library",
+  "slug": "brooklynpubliclibrary",
+  "ats": "workday"
  },
  {
   "name": "Brooks Automation",
@@ -7380,6 +7390,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Decision Technologies",
+  "slug": "decision-technologies-inc",
+  "ats": "rippling"
+ },
+ {
   "name": "Deckers Brands",
   "slug": "deckers",
   "ats": "workday"
@@ -7393,6 +7408,11 @@
   "name": "Dedalus Labs",
   "slug": "dedalus-labs",
   "ats": "ashby"
+ },
+ {
+  "name": "Dedicated Computing",
+  "slug": "dedicated-computing-llc",
+  "ats": "rippling"
  },
  {
   "name": "Dee Zee",
@@ -7558,6 +7578,11 @@
   "name": "DEPT",
   "slug": "dept",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Derex Technologies",
+  "slug": "DerexTechnologiesInc",
+  "ats": "smartrecruiters"
  },
  {
   "name": "Descript",
@@ -11545,6 +11570,11 @@
   "ats": "workday"
  },
  {
+  "name": "GSMA",
+  "slug": "gsma",
+  "ats": "workday"
+ },
+ {
   "name": "Guardant Health",
   "slug": "gh",
   "ats": "workday"
@@ -12182,6 +12212,11 @@
  {
   "name": "Hitachi Energy",
   "slug": "hitachi",
+  "ats": "workday"
+ },
+ {
+  "name": "HITT Contracting",
+  "slug": "hitt",
   "ats": "workday"
  },
  {
@@ -14620,6 +14655,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Lansing Board of Water & Light",
+  "slug": "lbwl",
+  "ats": "workday"
+ },
+ {
   "name": "Larian Studios",
   "slug": "larian",
   "ats": "lever"
@@ -15055,6 +15095,11 @@
   "ats": "oracle"
  },
  {
+  "name": "Lindt & Sprüngli",
+  "slug": "lindtspruengli",
+  "ats": "workday"
+ },
+ {
   "name": "Lindy",
   "slug": "lindy",
   "ats": "ashby"
@@ -15138,6 +15183,11 @@
   "name": "Lithic",
   "slug": "lithic",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Lithium Americas",
+  "slug": "lithiumamericas",
+  "ats": "workday"
  },
  {
   "name": "Litmus",
@@ -15498,6 +15548,11 @@
   "name": "Lunon",
   "slug": "lunon",
   "ats": "ashby"
+ },
+ {
+  "name": "Luther Seminary",
+  "slug": "luther-seminary-job-board",
+  "ats": "rippling"
  },
  {
   "name": "Luxium Solutions",
@@ -18030,6 +18085,11 @@
   "ats": "workday"
  },
  {
+  "name": "Norfolk State University",
+  "slug": "nsu",
+  "ats": "workday"
+ },
+ {
   "name": "Normal Computing",
   "slug": "normalcomputing",
   "ats": "ashby"
@@ -18038,6 +18098,11 @@
   "name": "North Cloud",
   "slug": "north-cloud",
   "ats": "rippling"
+ },
+ {
+  "name": "North Mississippi Health Services",
+  "slug": "nmhs",
+  "ats": "workday"
  },
  {
   "name": "North Star Staffing Solutions",
@@ -18153,6 +18218,11 @@
   "name": "NOV",
   "slug": "egay.fa.us6.oraclecloud.com",
   "ats": "oracle"
+ },
+ {
+  "name": "Nova Biomedical",
+  "slug": "novabiomedical",
+  "ats": "greenhouse"
  },
  {
   "name": "Nova Talent",
@@ -18653,6 +18723,11 @@
   "name": "OnLogic",
   "slug": "onlogic-inc",
   "ats": "workable"
+ },
+ {
+  "name": "Onni Group",
+  "slug": "onni",
+  "ats": "workday"
  },
  {
   "name": "onsemi",
@@ -19930,6 +20005,11 @@
   "ats": "workday"
  },
  {
+  "name": "PL Marketing",
+  "slug": "plmarketing",
+  "ats": "workday"
+ },
+ {
   "name": "Plaid",
   "slug": "plaid",
   "ats": "ashby"
@@ -20388,6 +20468,11 @@
   "name": "Primient",
   "slug": "primient",
   "ats": "workday"
+ },
+ {
+  "name": "Primordiant",
+  "slug": "primordiant",
+  "ats": "ashby"
  },
  {
   "name": "Primoris Services",
@@ -21823,6 +21908,11 @@
   "name": "Robert Half",
   "slug": "roberthalf",
   "ats": "workday"
+ },
+ {
+  "name": "Robertson, Anschutz, Schneid, Crane & Partners",
+  "slug": "raslegalgroup",
+  "ats": "rippling"
  },
  {
   "name": "Robinhood",
@@ -23300,6 +23390,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Skyeton",
+  "slug": "skyeton-inc",
+  "ats": "rippling"
+ },
+ {
   "name": "SkyGig",
   "slug": "skygig",
   "ats": "workable"
@@ -24465,6 +24560,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Sunoco",
+  "slug": "energytransfer",
+  "ats": "workday"
+ },
+ {
   "name": "SunSource",
   "slug": "sunsrce",
   "ats": "lever"
@@ -25133,6 +25233,11 @@
   "name": "Tenstorrent",
   "slug": "tenstorrent",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Tepa",
+  "slug": "tepa",
+  "ats": "workday"
  },
  {
   "name": "Terabase",
@@ -26430,6 +26535,11 @@
   "ats": "lever"
  },
  {
+  "name": "Type One Energy",
+  "slug": "type-one-energy-group",
+  "ats": "rippling"
+ },
+ {
   "name": "Typeface",
   "slug": "typeface",
   "ats": "greenhouse"
@@ -27402,6 +27512,11 @@
  {
   "name": "Vibrant Emotional Health",
   "slug": "vibrant",
+  "ats": "workday"
+ },
+ {
+  "name": "Vibrantz Technologies",
+  "slug": "vibrantz",
   "ats": "workday"
  },
  {
