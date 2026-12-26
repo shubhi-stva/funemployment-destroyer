@@ -3120,6 +3120,11 @@
   "ats": "workday"
  },
  {
+  "name": "Baptist Memorial Health Care",
+  "slug": "fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com",
+  "ats": "oracle"
+ },
+ {
   "name": "Barclays",
   "slug": "barclays",
   "ats": "workday"
@@ -5085,6 +5090,11 @@
   "ats": "workday"
  },
  {
+  "name": "CDPQ",
+  "slug": "cdpq",
+  "ats": "workday"
+ },
+ {
   "name": "CDW Corporation",
   "slug": "cdw",
   "ats": "workday"
@@ -6060,6 +6070,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "CodeHS",
+  "slug": "codehs",
+  "ats": "rippling"
+ },
+ {
   "name": "Coder",
   "slug": "coder",
   "ats": "ashby"
@@ -6167,6 +6182,11 @@
  {
   "name": "Collectors",
   "slug": "collectorsuniverse",
+  "ats": "workday"
+ },
+ {
+  "name": "College Board",
+  "slug": "collegeboard",
   "ats": "workday"
  },
  {
@@ -6620,6 +6640,11 @@
   "ats": "workday"
  },
  {
+  "name": "Cornerstone",
+  "slug": "cornerstonenetwork",
+  "ats": "workday"
+ },
+ {
   "name": "Cornerstone Building Brands",
   "slug": "CornerstoneBuildingBrandsCareers",
   "ats": "smartrecruiters"
@@ -7035,6 +7060,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "Culper Technology",
+  "slug": "culpertechnology",
+  "ats": "rippling"
+ },
+ {
   "name": "Cultivarium",
   "slug": "convergentresearch",
   "ats": "lever"
@@ -7148,6 +7178,11 @@
   "name": "Cyngyn",
   "slug": "cyngn",
   "ats": "rippling"
+ },
+ {
+  "name": "Cypherpunk",
+  "slug": "cypherpunk",
+  "ats": "ashby"
  },
  {
   "name": "CyrusOne",
@@ -8215,6 +8250,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "DwyerOmega",
+  "slug": "dwyeromega",
+  "ats": "workday"
+ },
+ {
   "name": "DXC Technology",
   "slug": "dxctechnology",
   "ats": "workday"
@@ -8243,6 +8283,11 @@
   "name": "e-Careers",
   "slug": "ecareers",
   "ats": "workable"
+ },
+ {
+  "name": "E-gineering",
+  "slug": "eginterns",
+  "ats": "greenhouse"
  },
  {
   "name": "E-Space",
@@ -8715,6 +8760,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Endeavour",
+  "slug": "summer_intern_program",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Endpoint Clinical",
   "slug": "endpointclinical",
   "ats": "lever"
@@ -8735,6 +8785,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Energy Transfer Partners",
+  "slug": "energytransfer",
+  "ats": "workday"
+ },
+ {
   "name": "Energy Vault",
   "slug": "energyvault",
   "ats": "lever"
@@ -8753,6 +8808,11 @@
   "name": "ENFOS",
   "slug": "enfos-inc",
   "ats": "workable"
+ },
+ {
+  "name": "ENFOS",
+  "slug": "enfos",
+  "ats": "greenhouse"
  },
  {
   "name": "Engelhart",
@@ -9875,6 +9935,11 @@
   "ats": "ashby"
  },
  {
+  "name": "First Solar",
+  "slug": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+  "ats": "oracle"
+ },
+ {
   "name": "First West Credit Union",
   "slug": "fa-eomj-saasfaprod1.fa.ocs.oraclecloud.com",
   "ats": "oracle"
@@ -10427,6 +10492,11 @@
  {
   "name": "Fresenius Medical Care",
   "slug": "freseniusmedicalcare",
+  "ats": "workday"
+ },
+ {
+  "name": "Fresh Start Foods",
+  "slug": "gfs",
   "ats": "workday"
  },
  {
@@ -11985,6 +12055,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Helm Operations",
+  "slug": "volarisgroup",
+  "ats": "workday"
+ },
+ {
   "name": "Helmerich & Payne",
   "slug": "hpinc",
   "ats": "workday"
@@ -12870,6 +12945,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "iManage",
+  "slug": "imanage",
+  "ats": "greenhouse"
+ },
+ {
   "name": "Imbue",
   "slug": "imbue",
   "ats": "greenhouse"
@@ -13583,6 +13663,11 @@
   "name": "Istari Digital",
   "slug": "istaridigital",
   "ats": "lever"
+ },
+ {
+  "name": "ITC Holdings",
+  "slug": "edqo.fa.us2.oraclecloud.com",
+  "ats": "oracle"
  },
  {
   "name": "Iterable",
@@ -15260,6 +15345,16 @@
   "ats": "workday"
  },
  {
+  "name": "Lloyds Bank",
+  "slug": "lbg",
+  "ats": "workday"
+ },
+ {
+  "name": "Lloyds Bank",
+  "slug": "lbg",
+  "ats": "workday"
+ },
+ {
   "name": "Loblaw Companies",
   "slug": "myview",
   "ats": "workday"
@@ -16195,6 +16290,11 @@
   "ats": "oracle"
  },
  {
+  "name": "Mazda Toyota Manufacturing USA",
+  "slug": "mtmus",
+  "ats": "workday"
+ },
+ {
   "name": "MBDA",
   "slug": "mbda",
   "ats": "workday"
@@ -16423,6 +16523,11 @@
   "name": "MEMX",
   "slug": "memx",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Menarini Group",
+  "slug": "menarini",
+  "ats": "workday"
  },
  {
   "name": "Menasha Corporation",
@@ -16830,6 +16935,11 @@
   "ats": "workday"
  },
  {
+  "name": "MiTek",
+  "slug": "mii",
+  "ats": "workday"
+ },
+ {
   "name": "Mitel Networks",
   "slug": "mitel",
   "ats": "workday"
@@ -17207,6 +17317,11 @@
  {
   "name": "MRI Software",
   "slug": "mrisoftware",
+  "ats": "workday"
+ },
+ {
+  "name": "MS Transverse Insurance Group",
+  "slug": "msigna",
   "ats": "workday"
  },
  {
@@ -18230,6 +18345,11 @@
   "ats": "ashby"
  },
  {
+  "name": "Novacore",
+  "slug": "nsminc",
+  "ats": "workday"
+ },
+ {
   "name": "Novanta",
   "slug": "novanta",
   "ats": "workday"
@@ -18247,6 +18367,11 @@
  {
   "name": "Novogradac",
   "slug": "novoco",
+  "ats": "workday"
+ },
+ {
+  "name": "Novonesis",
+  "slug": "novonesis",
   "ats": "workday"
  },
  {
@@ -18875,6 +19000,11 @@
   "ats": "lever"
  },
  {
+  "name": "OPEX",
+  "slug": "cbcz.fa.us2.oraclecloud.com",
+  "ats": "oracle"
+ },
+ {
   "name": "Ophelia",
   "slug": "ophelia",
   "ats": "greenhouse"
@@ -19297,6 +19427,11 @@
  {
   "name": "PanAgora",
   "slug": "empower",
+  "ats": "workday"
+ },
+ {
+  "name": "Panduit",
+  "slug": "panduit",
   "ats": "workday"
  },
  {
@@ -19805,6 +19940,11 @@
   "ats": "workday"
  },
  {
+  "name": "PHI Aviation",
+  "slug": "phigroup",
+  "ats": "workday"
+ },
+ {
   "name": "Phia",
   "slug": "phia",
   "ats": "ashby"
@@ -20033,6 +20173,11 @@
   "name": "PlanetArt",
   "slug": "planetart",
   "ats": "workable"
+ },
+ {
+  "name": "PlanetiQ",
+  "slug": "planetiq",
+  "ats": "breezy"
  },
  {
   "name": "PlanetScale",
@@ -21405,6 +21550,11 @@
   "ats": "workday"
  },
  {
+  "name": "Regeneron Pharmaceuticals",
+  "slug": "regeneron",
+  "ats": "workday"
+ },
+ {
   "name": "REGENT",
   "slug": "regent",
   "ats": "ashby"
@@ -22155,6 +22305,11 @@
   "ats": "workday"
  },
  {
+  "name": "Ruan",
+  "slug": "ruan",
+  "ats": "workday"
+ },
+ {
   "name": "Rubie",
   "slug": "rubie",
   "ats": "ashby"
@@ -22198,6 +22353,11 @@
   "name": "Runwise",
   "slug": "runwise",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Rush University System for Health",
+  "slug": "rush",
+  "ats": "workday"
  },
  {
   "name": "Russell Investments",
@@ -22500,6 +22660,11 @@
   "ats": "workday"
  },
  {
+  "name": "Sargent & Lundy",
+  "slug": "sargentlundy",
+  "ats": "workday"
+ },
+ {
   "name": "Saronic",
   "slug": "saronic",
   "ats": "ashby"
@@ -22782,6 +22947,11 @@
  {
   "name": "Select Milk Producers",
   "slug": "selectmilk",
+  "ats": "workday"
+ },
+ {
+  "name": "Selective Insurance",
+  "slug": "selective",
   "ats": "workday"
  },
  {
@@ -23713,6 +23883,11 @@
   "name": "Sonsoft",
   "slug": "SonsoftInc",
   "ats": "smartrecruiters"
+ },
+ {
+  "name": "Sony",
+  "slug": "sonyglobal",
+  "ats": "workday"
  },
  {
   "name": "Sony",
@@ -24805,6 +24980,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "Systems, LLC",
+  "slug": "chamberlain",
+  "ats": "workday"
+ },
+ {
   "name": "SZNS Solutions",
   "slug": "szns",
   "ats": "workable"
@@ -24867,6 +25047,11 @@
  {
   "name": "Take Two",
   "slug": "taketwo",
+  "ats": "greenhouse"
+ },
+ {
+  "name": "Take Two",
+  "slug": "t2earlycareers",
   "ats": "greenhouse"
  },
  {
@@ -25200,6 +25385,11 @@
   "ats": "smartrecruiters"
  },
  {
+  "name": "Tenet Healthcare",
+  "slug": "eodr.fa.us2.oraclecloud.com",
+  "ats": "oracle"
+ },
+ {
   "name": "Tenet3",
   "slug": "tenet3",
   "ats": "greenhouse"
@@ -25333,6 +25523,11 @@
   "name": "Texas Capital Bank",
   "slug": "texascapitalbank",
   "ats": "workday"
+ },
+ {
+  "name": "Texas Democratic Party",
+  "slug": "texas-democratic-party",
+  "ats": "rippling"
  },
  {
   "name": "Texas Instruments",
@@ -25528,6 +25723,11 @@
   "name": "The Kinetic Group",
   "slug": "thekineticgroup",
   "ats": "workday"
+ },
+ {
+  "name": "The Manitowoc Company",
+  "slug": "fda.fa.us1.oraclecloud.com",
+  "ats": "oracle"
  },
  {
   "name": "The MJ Companies",
@@ -26033,6 +26233,11 @@
   "name": "Tower Research Capital",
   "slug": "towerresearchcapital",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Toyota",
+  "slug": "toyota",
+  "ats": "workday"
  },
  {
   "name": "Toyota",
@@ -26665,6 +26870,11 @@
   "ats": "workday"
  },
  {
+  "name": "Ultra Maritime",
+  "slug": "ultra",
+  "ats": "workday"
+ },
+ {
   "name": "UMB",
   "slug": "umb",
   "ats": "workday"
@@ -27150,6 +27360,11 @@
   "ats": "workday"
  },
  {
+  "name": "Vanderbilt Mortgage and Finance",
+  "slug": "claytonhomes",
+  "ats": "workday"
+ },
+ {
   "name": "Vanderbilt University",
   "slug": "ecsr.fa.us2.oraclecloud.com",
   "ats": "oracle"
@@ -27330,6 +27545,11 @@
   "ats": "greenhouse"
  },
  {
+  "name": "Veracity Insurance Solutions",
+  "slug": "veracityinsurance-careers",
+  "ats": "rippling"
+ },
+ {
   "name": "Veradigm",
   "slug": "veradigm",
   "ats": "workday"
@@ -27427,6 +27647,11 @@
  {
   "name": "Vertex",
   "slug": "vertexinc",
+  "ats": "workday"
+ },
+ {
+  "name": "Vertex Education",
+  "slug": "vertexeducation",
   "ats": "workday"
  },
  {
@@ -28280,6 +28505,11 @@
   "ats": "workable"
  },
  {
+  "name": "Willis Re",
+  "slug": "willisre",
+  "ats": "workday"
+ },
+ {
   "name": "Wilmington Trust",
   "slug": "mtb",
   "ats": "workday"
@@ -28498,6 +28728,11 @@
   "name": "Worldly",
   "slug": "worldly",
   "ats": "ashby"
+ },
+ {
+  "name": "Worldpac",
+  "slug": "worldpac",
+  "ats": "workday"
  },
  {
   "name": "Worldpay",
@@ -28828,6 +29063,11 @@
   "name": "Zen3",
   "slug": "Zen31",
   "ats": "smartrecruiters"
+ },
+ {
+  "name": "Zendar",
+  "slug": "zendar",
+  "ats": "breezy"
  },
  {
   "name": "Zendesk",
