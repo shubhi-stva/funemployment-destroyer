@@ -1285,6 +1285,11 @@
   "ats": "workday"
  },
  {
+  "name": "Altis",
+  "slug": "altis",
+  "ats": "ashby"
+ },
+ {
   "name": "Altium Packaging",
   "slug": "ccc",
   "ats": "workday"
@@ -6478,6 +6483,11 @@
   "name": "Confluent",
   "slug": "confluent",
   "ats": "ashby"
+ },
+ {
+  "name": "Confluent",
+  "slug": "confluent",
+  "ats": "breezy"
  },
  {
   "name": "ConnectDER",
@@ -15493,6 +15503,11 @@
   "name": "Loop",
   "slug": "loop",
   "ats": "greenhouse"
+ },
+ {
+  "name": "Loop",
+  "slug": "loop",
+  "ats": "rippling"
  },
  {
   "name": "Loram",
