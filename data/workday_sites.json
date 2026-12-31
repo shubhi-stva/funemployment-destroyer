@@ -934,6 +934,12 @@
   "site": "avav",
   "name": "Avav"
  },
+ "avera": {
+  "dc": null,
+  "site": null,
+  "name": "Avera",
+  "attempts": 1
+ },
  "aveva": {
   "dc": "wd3",
   "site": "aveva_careers",
@@ -4031,6 +4037,12 @@
   "site": "gunvor_careers",
   "name": "Gunvor"
  },
+ "haemonetics": {
+  "dc": null,
+  "site": null,
+  "name": "Haemonetics",
+  "attempts": 1
+ },
  "hagerty": {
   "dc": "wd5",
   "site": "hagerty",
@@ -6722,6 +6734,12 @@
   "name": "Occidental Petroleum",
   "attempts": 4
  },
+ "pacelabs": {
+  "dc": null,
+  "site": null,
+  "name": "Pace Analytical Services",
+  "attempts": 1
+ },
  "pacificlife": {
   "dc": "wd1",
   "site": "pacificlifecareers",
@@ -8443,6 +8461,12 @@
   "dc": "wd1",
   "site": "Tencent_Careers",
   "name": "Tencent"
+ },
+ "tep": {
+  "dc": null,
+  "site": null,
+  "name": "Tucson Electric Power",
+  "attempts": 1
  },
  "tepa": {
   "dc": null,
