@@ -938,7 +938,7 @@
   "dc": null,
   "site": null,
   "name": "Avera",
-  "attempts": 2
+  "attempts": 3
  },
  "aveva": {
   "dc": "wd3",
@@ -4041,7 +4041,7 @@
   "dc": null,
   "site": null,
   "name": "Haemonetics",
-  "attempts": 2
+  "attempts": 3
  },
  "hagerty": {
   "dc": "wd5",
@@ -6738,7 +6738,7 @@
   "dc": null,
   "site": null,
   "name": "Pace Analytical Services",
-  "attempts": 2
+  "attempts": 3
  },
  "pacificlife": {
   "dc": "wd1",
