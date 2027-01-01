@@ -938,7 +938,7 @@
   "dc": null,
   "site": null,
   "name": "Avera",
-  "attempts": 1
+  "attempts": 2
  },
  "aveva": {
   "dc": "wd3",
@@ -4041,7 +4041,7 @@
   "dc": null,
   "site": null,
   "name": "Haemonetics",
-  "attempts": 1
+  "attempts": 2
  },
  "hagerty": {
   "dc": "wd5",
@@ -6738,7 +6738,7 @@
   "dc": null,
   "site": null,
   "name": "Pace Analytical Services",
-  "attempts": 1
+  "attempts": 2
  },
  "pacificlife": {
   "dc": "wd1",
@@ -8463,10 +8463,9 @@
   "name": "Tencent"
  },
  "tep": {
-  "dc": null,
-  "site": null,
-  "name": "Tucson Electric Power",
-  "attempts": 1
+  "dc": "wd1",
+  "site": "tep",
+  "name": "Tucson Electric Power"
  },
  "tepa": {
   "dc": null,
