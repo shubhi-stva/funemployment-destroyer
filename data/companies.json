@@ -5110,6 +5110,11 @@
   "ats": "workday"
  },
  {
+  "name": "Cbha",
+  "slug": "cbha.fa.us2.oraclecloud.com",
+  "ats": "oracle"
+ },
+ {
   "name": "Cboe",
   "slug": "cboe",
   "ats": "workday"
@@ -7090,6 +7095,11 @@
   "ats": "workday"
  },
  {
+  "name": "Cspire Telapex",
+  "slug": "cspire-telapex",
+  "ats": "workday"
+ },
+ {
   "name": "CTB",
   "slug": "emsl.fa.us2.oraclecloud.com",
   "ats": "oracle"
@@ -8418,6 +8428,11 @@
   "name": "eBay",
   "slug": "ebay",
   "ats": "workday"
+ },
+ {
+  "name": "Ebfr",
+  "slug": "ebfr.fa.us2.oraclecloud.com",
+  "ats": "oracle"
  },
  {
   "name": "Echo Global Logistics",
@@ -16882,6 +16897,11 @@
  {
   "name": "Miele",
   "slug": "miele",
+  "ats": "workday"
+ },
+ {
+  "name": "Mii",
+  "slug": "mii",
   "ats": "workday"
  },
  {
